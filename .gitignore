@@ -22,3 +22,9 @@ deploy-test.ps1
 *.suo
 Thumbs.db
 .DS_Store
+
+# Environment files (secrets)
+.env
+.env.*
+!.env.example
+!.env.template
